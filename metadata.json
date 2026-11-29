@@ -1,0 +1,6 @@
+{
+  "name": "Picross",
+  "description": "Offline-capable Picross (Nonogram) logic puzzle game featuring 5x5, 10x10, and 15x15 curated pixel-art and endless deterministic procedural puzzles, tactile drag controls, clues auto-check, hints, mistakes mode, and synthesized audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
