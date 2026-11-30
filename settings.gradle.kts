@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "Picross"
+rootProject.name = "Nonogram"
 
 include(":app")

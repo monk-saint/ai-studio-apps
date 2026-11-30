@@ -1,6 +1,7 @@
 <resources>
-    <string name="app_name">Picross</string>
-    <string name="subtitle_atelier">Nonogram Logic Atelier</string>
+    <string name="app_name">Nonogram: Logic Pic Puzzle</string>
+    <string name="home_brand_title">Nonogram</string>
+    <string name="subtitle_atelier">Logic Pic Puzzle</string>
     <string name="nav_back">Back to puzzles</string>
     <string name="action_settings">Settings</string>
     <string name="action_sound_on">Sound enabled</string>

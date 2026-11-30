@@ -3,6 +3,6 @@
     <item
         android:width="66dp"
         android:height="66dp"
-        android:drawable="@drawable/picross_icon_fg_1795965042157"
+        android:drawable="@drawable/nonogram_icon_fg"
         android:gravity="center" />
 </layer-list>
